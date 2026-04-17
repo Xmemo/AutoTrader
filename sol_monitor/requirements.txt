@@ -1,0 +1,5 @@
+telethon>=1.27.0
+PySocks>=1.7.1
+pytz>=2022.1 
+scikit-learn>=1.0
+numpy>=1.21 
